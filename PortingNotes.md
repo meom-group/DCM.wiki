@@ -31,9 +31,25 @@ latter case, drakkar namelist block are just ignored.
 ### DCM layout: 
   * You clone DCM from github with :
 >  git clone https://github.com/meom-group/DCM.git DCM_4.0beta
+  * Now in `DCM_4.Obeta` directory you have: 
+    * `DCMTOOLS  DOC  License  README.md  RUNTOOLS`
+  * After this  cloning, you need to load the NEMO reference version (at the svn revision compatible with the DRAKKAR modified files), in `DCMTOOLS/NEMOREF`:
 
-  * After this  cloning, you need to load the NEMO reference version:
+> cd DCMTOOLS/NEMOREF  
+> ./getnemoref.sh
+  * `DCMTOOLS/DRAKKAR` and `DCMTOOLS/NEMOREF` hold `NEMO4` sub-directory, where the nemo4 system take place.
 
+> cd DCMTOOLS/DRAKKAR/NEMO4  
+> ls  
+
+`arch  cfgs  doc  ext  mk  src  tests  tools` which is the new NEMO layout.   
+   * `arch` holds the arch file for fcm compilation
+   * `cfgs` holds the reference configurations
+   * `ext` holds all external packages ( *e.g:* `IOIPS AGRIF` and `FCM`)
+   * `mk` holds the compilation tools based on `ext/FCM`
+   * `src` holds the core NEMO code (fortran90)
+   * `tests` holds the test-case configurations
+   * `tools` holds the NEMO associated tools ( *e.g:* `WEIGHTS`, `MPP_PREP` ...  )
 
 ***
 
