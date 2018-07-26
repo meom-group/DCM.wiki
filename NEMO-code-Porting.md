@@ -18,7 +18,7 @@
 | ./OPA_SRC/TRA/tradmp.F90 | | |     
 | ./OPA_SRC/DIA/diadimg.F90 | | |     
 | ./OPA_SRC/DIA/diawri.F90 | | |     
-| ./OPA_SRC/DIA/diawri_dimg.h90 | | |     
+| ./OPA_SRC/DIA/diawri_dimg.h90 |no more dimg in NEMO ! |KO |     
 | ./OPA_SRC/LBC/mppini.F90 | | |     
 | ./OPA_SRC/LBC/mppini_2.h90 | | |     
 | ./OPA_SRC/LBC/lib_mpp.F90 | | |     
@@ -32,7 +32,7 @@
 | ./OPA_SRC/timing.F90 | | |     
 | ./OPA_SRC/stpctl.F90 | | |     
 | ./LIM_SRC_2/limdmp_2.F90 | | |     
-| ./LIM_SRC_2/limwri_dimg_2.h90 | | |     
+| ./LIM_SRC_2/limwri_dimg_2.h90 |no more dimg in NEMO |KO |     
 | ./LIM_SRC_2/limrst_2.F90 | | |     
 | ./LIM_SRC_2/iceini_2.F90 | | |     
 | ./TOP_SRC/trcrst.F90 | | |     
