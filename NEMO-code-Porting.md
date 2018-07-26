@@ -5,7 +5,7 @@
 | ./OPA_SRC/DOM/domzgr.F90 | | |     
 | ./OPA_SRC/DOM/dtatsd.F90 | | |     
 | ./OPA_SRC/DOM/domain.F90 | | |     
-| ./OPA_SRC/DOM/dommsk.F90 | | |     
+| ./OPA_SRC/DOM/dommsk.F90 | Allow for shlat2D. Remove useless key_agrif testing. Report changes for specific config  in usrdef_fmask.F90 | OK|     
 | ./OPA_SRC/DOM/domhgr.F90 | | |     
 | ./OPA_SRC/ZDF/zdftke.F90 | | |     
 | ./OPA_SRC/ZDF/zdftmx.F90 | | |     
