@@ -64,7 +64,7 @@ latter case, drakkar namelist block are just ignored.
 ## Porting NEMO code :
   * In order to do this porting, we first check the differences between DRAKKAR and NEMOREF in the last NEMODRAK revision.
   * Then we try to implement the relevant changes in the NEMO4 code (in the DRAKKAR tree, of course). 
-  * A decicated page is used to describe this action, in order not to fill up this page.
+  * A [[decicated page| NEMO code Porting]] is used to describe this action, in order not to fill up this page.
 
 
 ***
