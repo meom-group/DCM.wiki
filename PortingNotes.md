@@ -23,9 +23,9 @@ stays the same:
 ***
 ## DCM coding rules
   * all DCM tools in `bin/` are prefixed by `dcm_`, no extension, `bash` assumed.
-  * all fortran code in DRAKKAR ( modified from NEMO reference) uses `#if defined key_drakkar` statement to clearly identify drakkar modifications. (This imply thay if key_drakkar is defined in CPP.keys, drakkar modification are taken into account, else the code is the standard NEMO_code).
+  * all fortran code in DRAKKAR ( modified from NEMO reference) uses `#if defined key_drakkar` statement to clearly identify drakkar modifications. (This imply thay if key_drakkar is defined in CPP.keys, drakkar modifications are taken into account, else the code is the standard NEMO code).
 makefile in the config directory, manage this cpp key according to the `REFONLY`keyword.
-  * When a namelist block is modified with respect to the standard one, we in fact put the modification only in a second dependent block suffixed with `_drk` (*e.g.:* `namrun_drk`). This allow the final namelists to be compatible between DRAKKAR and NEMO standard versions (in this
+  * When a namelist block is modified with respect to the standard one, we in fact put the modifications only in a second independent block suffixed with `_drk` (*e.g.:* `namrun_drk`). This allow the final namelists to be compatible between DRAKKAR and NEMO standard versions (in this
 latter case, drakkar namelist block are just ignored.
 
 ### DCM layout: 
