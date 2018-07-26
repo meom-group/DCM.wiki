@@ -1,6 +1,45 @@
 # DRAKKAR NEMO: from 3.5 to 4.0beta
 ## list of f90 files in NEMODRAK_3.6:
-
+| Module | comment | status |
+|:-------|:--------|:------:|
+| ./OPA_SRC/DOM/domzgr.F90 | | |     
+| ./OPA_SRC/DOM/dtatsd.F90 | | |     
+| ./OPA_SRC/DOM/domain.F90 | | |     
+| ./OPA_SRC/DOM/dommsk.F90 | | |     
+| ./OPA_SRC/DOM/domhgr.F90 | | |     
+| ./OPA_SRC/ZDF/zdftke.F90 | | |     
+| ./OPA_SRC/ZDF/zdftmx.F90 | | |     
+| ./OPA_SRC/IOM/in_out_manager.F90 | | |     
+| ./OPA_SRC/IOM/iom_rstdimg.F90 | | |     
+| ./OPA_SRC/IOM/iom.F90 | | |     
+| ./OPA_SRC/IOM/restart.F90 | | |     
+| ./OPA_SRC/TRA/trabbl.F90 | | |     
+| ./OPA_SRC/TRA/tradmp.F90 | | |     
+| ./OPA_SRC/DIA/diadimg.F90 | | |     
+| ./OPA_SRC/DIA/diawri.F90 | | |     
+| ./OPA_SRC/DIA/diawri_dimg.h90 | | |     
+| ./OPA_SRC/LBC/mppini.F90 | | |     
+| ./OPA_SRC/LBC/mppini_2.h90 | | |     
+| ./OPA_SRC/LBC/lib_mpp.F90 | | |     
+| ./OPA_SRC/SBC/shapiro.F90 | | |     
+| ./OPA_SRC/SBC/sbcblk_core.F90 | | |     
+| ./OPA_SRC/SBC/sbcrnf.F90 | | |     
+| ./OPA_SRC/SBC/sbcssr.F90 | | |     
+| ./OPA_SRC/SBC/sbcice_lim.F90 | | |     
+| ./OPA_SRC/BDY/bdyini.F90 | | |     
+| ./OPA_SRC/nemogcm.F90 | | |     
+| ./OPA_SRC/timing.F90 | | |     
+| ./OPA_SRC/stpctl.F90 | | |     
+| ./LIM_SRC_2/limdmp_2.F90 | | |     
+| ./LIM_SRC_2/limwri_dimg_2.h90 | | |     
+| ./LIM_SRC_2/limrst_2.F90 | | |     
+| ./LIM_SRC_2/iceini_2.F90 | | |     
+| ./TOP_SRC/trcrst.F90 | | |     
+| ./TOP_SRC/trcnam.F90 | | |     
+| ./LIM_SRC_3/limwri_dimg.h90 | | |     
+| ./LIM_SRC_3/limrst.F90 | | |     
+| ./SAS_SRC/nemogcm.F90 | | |     
+| ./SAS_SRC/diawri.F90 | | | 
 
 
 
