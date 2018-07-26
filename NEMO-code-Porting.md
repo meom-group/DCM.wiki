@@ -4,7 +4,7 @@
 |:-------|:--------|:------:|
 | ./OPA_SRC/DOM/domzgr.F90 | | |     
 | ./OPA_SRC/DOM/dtatsd.F90 | | |     
-| ./OPA_SRC/DOM/domain.F90 | | |     
+| ./OPA_SRC/DOM/domain.F90 | Read namdom_drk for `cn_dirout`, differenciate restartdir in and out, linked with the drakkar restart strategy. Remove useless key_agrif checking. | OK |     
 | ./OPA_SRC/DOM/dommsk.F90 | Allow for shlat2D. Remove useless key_agrif testing. Report changes for specific config  in usrdef_fmask.F90 | OK|   
 | ==> *OCE/USR/usrdef_fmask.F90* | Add mask modification for ORCA025 configuration | OK|    
 | ./OPA_SRC/DOM/domhgr.F90 | | |     
