@@ -53,5 +53,15 @@ latter case, drakkar namelist block are just ignored.
 
 ***
 
-## Porting dcm tools :
-  * 
+## Porting DCM tools
+  * DCM tools are now in `$HOMEDCM/bin`
+  * templates file (makefile, module_example, bash setup files, CPP.keys, etc...) are in `$HOMEDCM/templates`
+
+## Porting NEMO tools :
+  * porting  `WEIGHTS`, `MPP_PREP`, `REBUILD_MPP`  OK
+  * problem detected for `OBSTOOLS` : link to the core NEMO routine is dangerous as changing files there, ( needed because of compilation error) also changes the files in core NEMO.  A ticket will be sent.
+
+## Porting NEMO code :
+  * In order to do this porting, we first check the differences between DRAKKAR and NEMOREF in the last NEMODRAK revision.
+  * Then we try to implement the relevant changes in the NEMO4 code (in the DRAKKAR tree, of course). 
+  * A decicated page is used to describe this action, in order not to fill up this page.
