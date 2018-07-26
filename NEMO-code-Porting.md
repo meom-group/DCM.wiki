@@ -27,7 +27,7 @@
 | ./OPA_SRC/SBC/sbcssr.F90 | | |     
 | ./OPA_SRC/SBC/sbcice_lim.F90 | | |     
 | ./OPA_SRC/BDY/bdyini.F90 | | |     
-| ./OPA_SRC/nemogcm.F90 | | |     
+| ./OPA_SRC/nemogcm.F90 | print step timing, change error flag and end message | OK|     
 | ./OPA_SRC/timing.F90 | | |     
 | ./OPA_SRC/stpctl.F90 | | |     
 | ./LIM_SRC_2/limdmp_2.F90 | | |     
