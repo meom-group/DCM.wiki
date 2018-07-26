@@ -12,7 +12,7 @@
 | ./OPA_SRC/IOM/in_out_manager.F90 |declare `cn_dirout` variable for model output directory | OK|     
 | ./OPA_SRC/IOM/iom_rstdimg.F90 | | |     
 | ./OPA_SRC/IOM/iom.F90 | Allow for file id with 4 digit in xios xml files. Also add new ids related to sections and intermember occiput output | OK|     
-| ./OPA_SRC/IOM/restart.F90 | | |     
+| ./OPA_SRC/IOM/restart.F90 | Change name of restart_oce files (in order to be ready for next segment) | OK|     
 | ./OPA_SRC/TRA/trabbl.F90 | | |     
 | ./OPA_SRC/TRA/tradmp.F90 | | |     
 | ./OPA_SRC/DIA/diadimg.F90 | | |     
