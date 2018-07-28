@@ -1,4 +1,4 @@
-# DRAKKAR NEMO: from 3.5 to 4.0beta
+# DRAKKAR NEMO: from 3.6 to 4.0beta
 ## list of f90 files in NEMODRAK_3.6:
 | Module | comment | status |
 |:-------|:--------|:------:|
@@ -15,7 +15,7 @@
 | ./OPA_SRC/IOM/iom.F90 | Allow for file id with 4 digit in xios xml files. Also add new ids related to sections and intermember occiput output | OK|     
 | ./OPA_SRC/IOM/restart.F90 | Change name of restart_oce files (in order to be ready for next segment) | OK|     
 | ./OPA_SRC/TRA/trabbl.F90 |Implement ln_kriteria for the activation of bbl. In NEMO4, additional test on gdept ?? |OK |     
-| ./OPA_SRC/TRA/tradmp.F90 | | |     
+| ./OPA_SRC/TRA/tradmp.F90 |Drakkar customization (AABW mask, local patch for restoring etc...). In NEMO4, all is setup in resto.nc  |resto.nc |     
 | ./OPA_SRC/DIA/diadimg.F90 |No more dimg in NEMO4 |KO |     
 | ./OPA_SRC/DIA/diawri.F90 | | |     
 | ./OPA_SRC/DIA/diawri_dimg.h90 |no more dimg in NEMO ! |KO |     
@@ -25,7 +25,7 @@
 | ./OPA_SRC/SBC/shapiro.F90 |New module used for smoothing fields in ssr procedure. | |     
 | ./OPA_SRC/SBC/sbcblk_core.F90 | | |     
 | ./OPA_SRC/SBC/sbcrnf.F90 | | |     
-| ./OPA_SRC/SBC/sbcssr.F90 | | |     
+| ./OPA_SRC/SBC/sbcssr.F90 |(1) Use of filtered model fields in the relaxation term, need shapiro (2) fade out relaxation in the vicinity of the coast. (3) local modification of ssr  |Porting |     
 | ./OPA_SRC/SBC/sbcice_lim.F90 | | |     
 | ./OPA_SRC/BDY/bdyini.F90 | | |     
 | ./OPA_SRC/nemogcm.F90 | print step timing, change error flag and end message | OK|     
